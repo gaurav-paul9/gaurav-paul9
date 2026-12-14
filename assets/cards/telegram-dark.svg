@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 68" width="276" height="68" role="img" aria-label="Telegram - @GauravPaul1">
+  <rect x="0.75" y="0.75" width="274.5" height="66.5" rx="13.25" fill="#111114" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="13" y="14" width="40" height="40" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(23 24) scale(0.833)">
+    <path d="M21.5 4.2 2.8 11.4c-.9.35-.88 1.62.03 1.94l4.7 1.65 1.82 5.65c.25.78 1.24.97 1.76.35l2.6-3.1 4.95 3.63c.7.52 1.7.14 1.89-.72L22.9 5.5c.2-.92-.68-1.66-1.4-1.3Z"/>
+  </g>
+  <text x="65" y="31" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Telegram</text>
+  <text x="65" y="49" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">@GauravPaul1</text>
+  <g fill="none" stroke="#71717a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(247 16) scale(0.65)">
+    <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+  </g>
+</svg>

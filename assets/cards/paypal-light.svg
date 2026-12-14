@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 68" width="276" height="68" role="img" aria-label="PayPal - paypal.me/gauravpaul9">
+  <rect x="0.75" y="0.75" width="274.5" height="66.5" rx="13.25" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.5"/>
+  <rect x="13" y="14" width="40" height="40" rx="10" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <g fill="#2563eb" transform="translate(23 24) scale(0.833)">
+    <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944 3.72a.77.77 0 0 1 .757-.644h6.72c2.87 0 4.864 1.387 4.462 4.197-.36 2.517-2.208 4.027-5.008 4.027H9.394a.77.77 0 0 0-.758.644l-.932 5.915-.628 3.478zm12.39-12.14c-.315 2.412-2.01 4.103-4.96 4.103h-1.855a.64.64 0 0 0-.632.536l-.89 5.647-.28 1.773a.49.49 0 0 0 .484.566h3.226c.357 0 .662-.26.718-.612l.03-.153.568-3.6.036-.198a.726.726 0 0 1 .718-.612h.452c2.927 0 5.218-1.188 5.888-4.626.277-1.425.134-2.615-.503-3.424z"/>
+  </g>
+  <text x="65" y="31" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">PayPal</text>
+  <text x="65" y="49" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">paypal.me/gauravpaul9</text>
+  <g fill="none" stroke="#a1a1aa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(247 16) scale(0.65)">
+    <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+  </g>
+</svg>
